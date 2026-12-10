@@ -79,7 +79,7 @@
 .sec-link{font-size:13px;font-weight:600;color:var(--terra-deep);text-decoration:none;display:inline-flex;align-items:center;gap:7px;transition:gap .2s}
 .sec-link:hover{gap:11px}
 
-/* APPROACH (compact — sits below case studies, so it's supporting material, not a headliner) */
+/* APPROACH (compact: sits below case studies, so it is supporting material, not a headliner) */
 .approach-compact{padding-top:clamp(28px,3.6vh,40px);padding-bottom:clamp(28px,3.6vh,40px)}
 .sec-head-tight .sec-h{font-size:clamp(20px,2vw,26px);margin-top:6px}
 .appr-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -133,7 +133,7 @@
   <img class="hero-mark" src="/images/brand/logo-mark-rose.png" width="900" height="558" alt="" aria-hidden="true" loading="eager">
   <div class="hero-inner">
     <div class="hero-left">
-      <div class="avail reveal"><span class="pulse"></span>Open to PM internships — Summer 2027.</div>
+      <div class="avail reveal"><span class="pulse"></span>Open to PM internships for Summer 2027.</div>
       <div class="eyebrow hero-role reveal d1">Product Manager</div>
       <h1 class="hero-name reveal d1">Anika <em>Badkul</em></h1>
       <p class="hero-headline reveal d2">Engineer's brain, product manager's instinct.</p>
@@ -173,7 +173,24 @@
   </div>
 
   <div class="cases">
-    <a href="cs-kobl-incentives.html" class="case case-link reveal">
+    <a href="cs-bereal-throwback.html" class="case case-link reveal">
+      <div class="case-head has-shot is-panel">
+        <img class="case-shot" src="/images/case-studies/bereal/cs-br-card.webp" width="1280" height="480" alt="BeReal Memories prototype screens preview" loading="lazy">
+        <span class="case-cat">PM Externship · BeReal</span>
+        <span class="case-year">2026</span>
+      </div>
+      <div class="case-body">
+        <h3 class="case-t">Memories, a growth feature for BeReal</h3>
+        <p class="case-d">An 8-week externship taking one feature from problem to tested prototype: competitive benchmarking, a user-journey map, a live Figma build, and a focus group that validated it on authenticity and clarity.</p>
+        <div class="case-foot">
+          <div class="impact"><span>Projected</span>+16% retention</div>
+          <span class="case-go">View project
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+    </a>
+
+    <a href="cs-kobl-incentives.html" class="case case-link reveal d1">
       <div class="case-head has-shot is-panel">
         <img class="case-shot" src="/images/case-studies/kobl/cs-kobl-card.webp" width="1280" height="480" alt="KOBL incentive management preview" loading="lazy">
         <span class="case-cat">PM Internship · KOBL</span>
@@ -190,24 +207,24 @@
       </div>
     </a>
 
-<a href="cs-schedule-builder.html" class="case case-link reveal d1">
+    <a href="cs-sdp-selfcheckout.html" class="case case-link reveal">
       <div class="case-head has-shot is-panel">
-        <img class="case-shot" src="/images/case-studies/schedule-builder/cs-sb-card.webp" width="1280" height="480" alt="Schedule Builder redesign preview" loading="lazy">
-        <span class="case-cat">UX Research &amp; Design · CompSci 325 (HCI)</span>
-        <span class="case-year">2026</span>
+        <img class="case-shot" src="/images/case-studies/selfcheckout/cs-sdp-card.webp" width="1280" height="480" alt="Self Checkout+ touchscreen interface preview" loading="lazy">
+        <span class="case-cat">Product &amp; UI Lead · Senior Design</span>
+        <span class="case-year">2025–2026</span>
       </div>
       <div class="case-body">
-        <h3 class="case-t">Rebuilding the campus Schedule Builder</h3>
-        <p class="case-d">A 30-person survey plus 9 interviews surfaced three friction points. Paper prototypes led to a hi-fi flow that unified prerequisites, ARR tracking, and conflict detection.</p>
+        <h3 class="case-t">Designing trust into a barcode-free checkout</h3>
+        <p class="case-d">A computer-vision grocery checkout with no barcodes. I owned the customer-facing experience and the integration layer, the full software stack above the CV model.</p>
         <div class="case-foot">
-          <div class="impact"><span>Impact</span>7 screens → 1 flow</div>
+          <div class="impact"><span>Result</span>&lt;6s &middot; 0 barcodes</div>
           <span class="case-go">View project
             <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </div>
       </div>
     </a>
 
-<a href="cs-mealplan.html" class="case case-link reveal d1">
+    <a href="cs-mealplan.html" class="case case-link reveal d1">
       <div class="case-head has-shot is-panel">
         <img class="case-shot" src="/images/case-studies/mealplan/cs-mp-card.webp" width="1280" height="480" alt="MealPlan honest meal planner preview" loading="lazy">
         <span class="case-cat">Product &amp; PRD · Hackathon</span>
@@ -224,22 +241,6 @@
       </div>
     </a>
 
-<a href="cs-sdp-selfcheckout.html" class="case case-link reveal d2">
-      <div class="case-head has-shot is-panel">
-        <img class="case-shot" src="/images/case-studies/selfcheckout/cs-sdp-card.webp" width="1280" height="480" alt="Self Checkout+ touchscreen interface preview" loading="lazy">
-        <span class="case-cat">Product &amp; UI Lead · Senior Design</span>
-        <span class="case-year">2025–2026</span>
-      </div>
-      <div class="case-body">
-        <h3 class="case-t">Designing trust into a barcode-free checkout</h3>
-        <p class="case-d">A computer-vision grocery checkout with no barcodes. I owned the customer-facing experience and the integration layer, the full software stack above the CV model.</p>
-        <div class="case-foot">
-          <div class="impact"><span>Result</span>&lt;6s &middot; 0 barcodes</div>
-          <span class="case-go">View project
-            <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-      </div>
-    </a>
   </div>
 </section>
 
