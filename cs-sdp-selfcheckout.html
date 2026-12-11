@@ -6,17 +6,17 @@
 <title>Self Checkout+ · Anika Badkul</title>
 <link rel="canonical" href="https://anikabadkul.com/cs-sdp-selfcheckout.html">
 <meta name="theme-color" content="#FBF8F3">
-<meta name="description" content="Designing trust into a barcode-free, computer-vision grocery checkout — under 6 seconds, zero barcodes.">
+<meta name="description" content="Designed trust into a barcode-free, computer-vision grocery checkout: under 6 seconds, zero barcodes.">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Self Checkout+ · Anika Badkul">
-<meta property="og:description" content="Designing trust into a barcode-free, computer-vision grocery checkout — under 6 seconds, zero barcodes.">
+<meta property="og:description" content="Designed trust into a barcode-free, computer-vision grocery checkout: under 6 seconds, zero barcodes.">
 <meta property="og:image" content="https://anikabadkul.com/images/social-preview.jpg">
 <meta property="og:url" content="https://anikabadkul.com/cs-sdp-selfcheckout.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Self Checkout+ · Anika Badkul">
-<meta name="twitter:description" content="Designing trust into a barcode-free, computer-vision grocery checkout — under 6 seconds, zero barcodes.">
+<meta name="twitter:description" content="Designed trust into a barcode-free, computer-vision grocery checkout: under 6 seconds, zero barcodes.">
 <meta name="twitter:image" content="https://anikabadkul.com/images/social-preview.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@
   --pad:max(56px, calc((100vw - var(--max)) / 2 + 56px));
 }
 /* base html/body, nav, nav::before, .logo-name, .nav-r, .nav-r a, .nav-toggle,
-   :focus-visible are all provided identically by shared site.css — removed the
+   :focus-visible are all provided identically by shared site.css, removed the
    duplicate copies that used to live here to avoid future drift */
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.logo img{display:block}
 .nav-badge{font-size:11px;font-weight:500;color:var(--bld);background:var(--bll);
@@ -62,11 +62,11 @@
 
 /* FOOTER: fully handled by the shared .ft-* system in site.css.
    (Removed a stale element-level `footer{display:flex;...}` rule left over from the old
-   footer design — it forced the new footer's two blocks side-by-side and pushed the
+   footer design, it forced the new footer's two blocks side-by-side and pushed the
    logo caption past the viewport on phones.) */
 
 /* SCROLL ANIMATIONS */
-/* .reveal / .d1-d4 handled by shared site.css — removed duplicate keyframe system that was fighting it */
+/* .reveal / .d1-d4 handled by shared site.css, removed duplicate keyframe system that was fighting it */
 
 /* Section dividers (preserved from the page's original look) */
 .cs-body .cs-section{border-bottom:1px solid rgba(196,125,110,.1)}
@@ -416,7 +416,7 @@
     Back to work
   </a>
   <div class="cs-eyebrow">Product & UI Lead · Senior Design Project · Computer Vision · React</div>
-  <h1 class="cs-title">Designing trust into a <em>barcode-free</em> checkout</h1>
+  <h1 class="cs-title">Designed trust into a <em>barcode-free</em> checkout</h1>
   <p class="cs-subtitle">Self Checkout+ is a computer vision grocery checkout system that identifies items without barcodes. I led the product direction and built the entire customer-facing experience, designing an interface that makes shoppers trust a system working invisibly behind the scenes.</p>
   <div class="cs-meta">
     <div class="cs-meta-item">
@@ -564,7 +564,7 @@
 
     <!-- 5: Receipt -->
     <div class="sc-gallery-item">
-      <p class="sr-only">Mockup: receipt preference screen — a four-step progress bar with Scan, Review, and Payment complete, asking “How would you like your receipt?” with Email selected, plus Print and Skip options.</p>
+      <p class="sr-only">Mockup: receipt preference screen, a four-step progress bar with Scan, Review, and Payment complete, asking “How would you like your receipt?” with Email selected, plus Print and Skip options.</p>
       <div class="sc-device" aria-hidden="true" inert>
         <div class="sc-header">
           <div class="sc-brand"><span class="sc-brand-mark"></span>SelfCheckout+</div>
@@ -610,7 +610,7 @@
 
     <!-- 6: Thank you -->
     <div class="sc-gallery-item">
-      <p class="sr-only">Mockup: confirmation screen — “Thank You! Your receipt has been emailed,” with a prompt to touch anywhere to restart.</p>
+      <p class="sr-only">Mockup: confirmation screen: “Thank You! Your receipt has been emailed,” with a prompt to touch anywhere to restart.</p>
       <div class="sc-device" aria-hidden="true" inert>
         <div class="sc-thankyou">
           <div class="sc-ty-glow"></div>
@@ -705,7 +705,7 @@
   <p class="body-p reveal">The customer-facing flow was one half of the product. The other half was the operator dashboard, the interface that lets store staff manage inventory, approve manual overrides, and monitor active sessions. I designed and built this separately from the customer UI, giving it a simpler, more utilitarian look that reads as an internal tool rather than a customer product.</p>
 
   <!-- Admin Dashboard: Inventory Tab -->
-  <p class="sr-only">Mockup: the admin inventory dashboard — a sidebar with store operations, a product database table showing item, category, price, CV detection confidence, and status, with summary stats for total items, active items, average confidence, and pending reviews.</p>
+  <p class="sr-only">Mockup: the admin inventory dashboard, a sidebar with store operations, a product database table showing item, category, price, CV detection confidence, and status, with summary stats for total items, active items, average confidence, and pending reviews.</p>
   <div class="ad-frame reveal" aria-hidden="true" inert>
     <div class="ad-shell">
       <div class="ad-sidebar">
@@ -874,7 +874,7 @@
   </div>
 
   <!-- Admin Dashboard: Override Queue -->
-  <p class="sr-only">Mockup: the override queue — three pending items the CV model could not identify, each with the lane, session, reason code, price, and Approve/Reject actions for store staff.</p>
+  <p class="sr-only">Mockup: the override queue, three pending items the CV model could not identify, each with the lane, session, reason code, price, and Approve/Reject actions for store staff.</p>
   <div class="ad-frame reveal" aria-hidden="true" inert>
     <div class="ad-shell">
       <div class="ad-sidebar">
